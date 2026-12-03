@@ -1,5 +1,5 @@
 # The Long Silence — Pantheon Gate
-# gate.obsidianmoontemple.com
+# realms.somnivael.com
 
 User-agent: *
 Allow: /
@@ -35,4 +35,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://gate.obsidianmoontemple.com/sitemap.xml
+Sitemap: https://realms.somnivael.com/sitemap.xml

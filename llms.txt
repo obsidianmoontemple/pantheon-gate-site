@@ -30,8 +30,8 @@ The world is open and fully playable now. This is not a beta or a waitlist.
 
 ## Key URLs
 
-- [The Long Silence: Divine Realms](https://gate.obsidianmoontemple.com/): What the game is, what it costs, and how the AI deity voices work.
-- [Play in your browser](https://gate.obsidianmoontemple.com/play.html): The Gate. Claim your egg and begin. Free, no download, no account needed to start.
+- [The Long Silence: Divine Realms](https://realms.somnivael.com/): What the game is, what it costs, and how the AI deity voices work.
+- [Play in your browser](https://realms.somnivael.com/play.html): The Gate. Claim your egg and begin. Free, no download, no account needed to start.
 - [Back it on Kickstarter](https://www.kickstarter.com/projects/obsidianmoontemple/the-long-silence-divine-realms): Pledge tiers from $1 to a $1,000 institutional licence for schools and museums.
 - [Temple of the Obsidian Moon](https://obsidianmoontemple.com/): The Temple that presents Pantheon Gate.
 
